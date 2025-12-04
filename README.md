@@ -4,6 +4,9 @@ Simpsons Character Recognition
 
 This project is a face recognition model trained to recognize characters from the TV show The Simpsons. The model uses deep learning techniques to identify characters based on images from the Simpsons dataset.
 
+
+you can find the dataset here: https://www.kaggle.com/datasets/alexattia/the-simpsons-characters-dataset
+
 Features:
 
 Character Identification: The model is trained to identify 30+ characters from the Simpsons universe.
